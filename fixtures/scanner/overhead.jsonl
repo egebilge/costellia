@@ -1,0 +1,1 @@
+{"type":"assistant","uuid":"a1","parentUuid":null,"timestamp":"2026-08-13T07:00:00.000Z","message":{"role":"assistant","model":"claude-opus-5","usage":{"input_tokens":5,"output_tokens":5,"cache_read_input_tokens":0,"cache_creation_input_tokens":0}}}

@@ -1,0 +1,5 @@
+{"type":"user","uuid":"bq1","parentUuid":null,"timestamp":"2026-08-12T14:00:00.000Z","message":{"role":"user","content":"Why is the settings page slow?"}}
+{"type":"assistant","uuid":"ba1","parentUuid":"bq1","timestamp":"2026-08-12T14:00:30.000Z","message":{"role":"assistant","model":"claude-sonnet-5","usage":{"input_tokens":900,"output_tokens":3200,"cache_read_input_tokens":8000,"cache_creation_input_tokens":21000,"cache_creation":{"ephemeral_5m_input_tokens":21000,"ephemeral_1h_input_tokens":0}}}}
+{bad line to exercise the skipped counter
+{"type":"user","uuid":"bq2","parentUuid":"ba1","timestamp":"2026-08-12T14:20:00.000Z","message":{"role":"user","content":[{"type":"text","text":"Memoize the list rows then"}]}}
+{"type":"assistant","uuid":"ba2","parentUuid":"bq2","timestamp":"2026-08-12T14:20:20.000Z","message":{"role":"assistant","model":"claude-sonnet-5","usage":{"input_tokens":300,"output_tokens":1400,"cache_read_input_tokens":29000,"cache_creation_input_tokens":500}}}

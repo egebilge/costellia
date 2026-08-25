@@ -1,0 +1,4 @@
+{"type":"user","uuid":"dq1","parentUuid":null,"timestamp":"2026-08-15T19:00:00.000Z","message":{"role":"user","content":"Debug the flaky sync test, it fails one run in five"}}
+{"type":"assistant","uuid":"da1","parentUuid":"dq1","timestamp":"2026-08-15T19:02:00.000Z","message":{"role":"assistant","model":"claude-fable-5","usage":{"input_tokens":3100,"output_tokens":15500,"cache_read_input_tokens":70000,"cache_creation_input_tokens":30000,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":30000}}}}
+{"type":"user","uuid":"dq2","parentUuid":"da1","timestamp":"2026-08-15T19:40:00.000Z","message":{"role":"user","content":"Great, now write a regression test for it"}}
+{"type":"assistant","uuid":"da2","parentUuid":"dq2","timestamp":"2026-08-15T19:41:00.000Z","message":{"role":"assistant","model":"experimental-model-x","usage":{"input_tokens":200,"output_tokens":800,"cache_read_input_tokens":0,"cache_creation_input_tokens":0}}}

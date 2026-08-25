@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "target": "ES2022",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": [],
+    "strict": true,
+    "skipLibCheck": true,
+    // esbuild does the bundling; tsc's only job on this half is to check it.
+    "noEmit": true
+  },
+  "include": ["src/web", "src/types.ts"]
+}

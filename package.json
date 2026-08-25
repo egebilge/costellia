@@ -1,0 +1,56 @@
+{
+  "name": "costellia",
+  "version": "0.1.1",
+  "description": "See what every AI query costs you — your Claude Code spend rendered as a living night sky. 100% local.",
+  "type": "module",
+  "bin": {
+    "costellia": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc && node scripts/build.mjs",
+    "type-check": "tsc --noEmit && tsc -p tsconfig.web.json",
+    "test": "npm run build && tsc -p tsconfig.web.json && node --test \"dist/**/*.test.js\"",
+    "prepublishOnly": "npm test",
+    "make-license": "tsc && node dist/tools/make-license.js"
+  },
+  "files": [
+    "dist",
+    "!dist/**/*.test.*",
+    "!dist/tools/**",
+    "fixtures/demo"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "tokens",
+    "cost",
+    "visualization",
+    "graph"
+  ],
+  "license": "MIT",
+  "author": "Ege Bilge",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/egebilge/costellia.git"
+  },
+  "homepage": "https://costellia.app",
+  "bugs": {
+    "url": "https://github.com/egebilge/costellia/issues"
+  },
+  "dependencies": {
+    "d3-force": "^3.0.0",
+    "d3-selection": "^3.0.0",
+    "d3-zoom": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/d3-force": "^3.0.10",
+    "@types/d3-selection": "^3.0.11",
+    "@types/d3-zoom": "^3.0.8",
+    "@types/node": "^22.10.2",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2023",
+    "strict": true,
+    "types": ["node"],
+    "outDir": "dist",
+    "rootDir": "src",
+    "declaration": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"],
+  // The browser half is bundled by esbuild and type-checked against DOM lib in
+  // tsconfig.web.json — compiling it here would fail on `window` and emit files
+  // nothing loads.
+  "exclude": ["src/web"]
+}

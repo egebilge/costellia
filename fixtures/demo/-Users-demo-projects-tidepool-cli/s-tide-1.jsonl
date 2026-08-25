@@ -1,0 +1,4 @@
+{"type":"user","uuid":"cq1","parentUuid":null,"timestamp":"2026-08-01T08:00:00.000Z","message":{"role":"user","content":"Add a --json flag to the export command"}}
+{"type":"assistant","uuid":"ca1","parentUuid":"cq1","timestamp":"2026-08-01T08:00:25.000Z","message":{"role":"assistant","model":"claude-haiku-4-5","usage":{"input_tokens":700,"output_tokens":2100,"cache_read_input_tokens":3000,"cache_creation_input_tokens":9000}}}
+{"type":"user","uuid":"cq2","parentUuid":"ca1","timestamp":"2026-08-01T08:15:00.000Z","message":{"role":"user","content":"Write the release notes for v2.3"}}
+{"type":"assistant","uuid":"ca2","parentUuid":"cq2","timestamp":"2026-08-01T08:15:30.000Z","message":{"role":"assistant","model":"claude-haiku-4-5","usage":{"input_tokens":500,"output_tokens":900,"cache_read_input_tokens":11000,"cache_creation_input_tokens":0}}}
