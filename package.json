@@ -1,6 +1,6 @@
 {
   "name": "costellia",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "See what every AI query costs you — your Claude Code spend rendered as a living night sky. 100% local.",
   "type": "module",
   "bin": {
