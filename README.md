@@ -62,8 +62,13 @@ A model with no price on file is shown in grey, tokens only; it is never guessed
 
 ## Free and paid
 
-This CLI is free and complete — `/api/license` reports Pro, so nothing here is gated. The paid
-product is the Mac app, which adds the menu bar, the live daily flow and budget alerts.
+This CLI is free and complete — `/api/license` reports Pro, so nothing here is gated. Every
+card, the model re-pricing, the session timelines and the CSV export all run without a key.
+
+The paid product is the Mac app: a native menu bar that carries today's spend, the live prompt
+flow and daily budget alerts — those are free there too — plus a licensed tier that unlocks the
+same six analyses this CLI already gives you: model re-pricing, tool weight, spend per commit,
+session timelines, per-project daily trend and CSV export.
 Licenses are Ed25519 keys verified offline: no activation server, nothing sent anywhere.
 
 ## What you get
